@@ -1,0 +1,5 @@
+# 06/01/2020
+Idag började jag med kodningen. Tidigare har jag fokuserat på mitt ER diagram. ER Diagrammet visar en många-till-många relation mellan användare och dokument. På bilden ser man vilka element som finns hos varje användare samt elementen -## för dokumenten. 
+
+
+Som sagt kodade jag stora delar av lektionen. Jag började med att kolla på tidigare kod och Powerpoint i classroom. Sedan strukturerade jag upp mitt filsystem för att navigationen ska vara enkel. Nu finns ett fullständigt inloggning- och registrering funktion. Det finns även validering till den grad att användarnamnet måste vara unikt och lösenordet måste skrivas två gånger och matcha varandra, annars får man ett felmeddelande. 
