@@ -8,5 +8,9 @@ Som sagt kodade jag stora delar av lektionen. Jag började med att kolla på tid
 
 20/02/2020
 Idag arbetade jag främst med att ta bort gamla buggar och lösa errors som var "specialfall" som kraschade programmet. Nu finns det en backup som initieras om något går väldigt fel.
-
 Jag gjorde även färdigt login/registrering och synkat det med databasen.
+
+
+
+27/02/2020
+Idag har jag arbetat med att ta bort buggar (vilket det var många av) och fixat så att man kan skapa dokument, ta bort dokument och redigera dokument.
