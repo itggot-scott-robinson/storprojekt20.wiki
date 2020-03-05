@@ -14,3 +14,8 @@ Jag gjorde även färdigt login/registrering och synkat det med databasen.
 
 27/02/2020
 Idag har jag arbetat med att ta bort buggar (vilket det var många av) och fixat så att man kan skapa dokument, ta bort dokument och redigera dokument.
+
+
+
+05/03/2020
+Idag hade jag mycket problem med buggar. Vi hade ingen lärare och det var svårt att lösa. Med lite hjälp av google och klasskompisar lyckades vi lösa det men nu har jag direkt stött på en ny bugg. help!
