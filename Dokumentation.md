@@ -19,3 +19,5 @@ Idag har jag arbetat med att ta bort buggar (vilket det var många av) och fixat
 
 05/03/2020
 Idag hade jag mycket problem med buggar. Vi hade ingen lärare och det var svårt att lösa. Med lite hjälp av google och klasskompisar lyckades vi lösa det men nu har jag direkt stött på en ny bugg. help!
+
+I början av lektion fick jag även feedback från Ludvig K. Han tyckte att det såg bra ut men att jag måste "fixa" min kodstruktur och lägga all SQL i ett separat dokumment. Detta tänker jag att jag gör i slutet av projektet.
