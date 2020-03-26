@@ -28,3 +28,8 @@ I början av lektion fick jag även feedback från Ludvig K. Han tyckte att det 
 Idag var jag tvungen att ladda ner ruby på nytt med alla gems. Det var problemet med olika verisioner och att de inte var kompatibla med gems. I mitt projekt jobbade jag med att lägga till funktionen att skapa dokumment med specifika grupp ID som kan delas med varandra för att skapa den andra många till många relationen. Jag har även lagt till så att man kan uppdatera doc_name och till och med radera docs. Jag har lite problem med att vissa namn inte vill visas när man använder special täcken som "é" men det löser jag nästa vecka genom att lägga på ett filter som bara tillåter UTF-8 symboler.
 
 Jag använder även ny dator så har svårigheter med commit men jag löser det ASAP.
+
+
+
+26/03/2020
+Jag behövde hjälp från början av lektionen, Emil var aldrig tillgänglig och ingen i min grupp visste vad problemet var. Vad om hjälp flera gånger i google meet men fick ingen hjälp. Kom ingesnstans idag.
