@@ -33,3 +33,7 @@ Jag använder även ny dator så har svårigheter med commit men jag löser det 
 
 26/03/2020
 Jag behövde hjälp från början av lektionen, Emil var aldrig tillgänglig och ingen i min grupp visste vad problemet var. Vad om hjälp flera gånger i google meet men fick ingen hjälp. Kom ingesnstans idag.
+
+
+16/04/2020
+Idag har jag börjat mer Yardoc. Jag kom en bit och är på god väg men vill skriva färdigt koden innan jag gör för mycket eftersom att förändringar i koden kan tillkomma. Jag lyckades även fixa update och delete funktionerna. Nu är det endast dela funktionen kvar innan det är färdigt.
